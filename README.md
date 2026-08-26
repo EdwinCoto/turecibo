@@ -241,3 +241,5 @@ Note: Pre-commit hooks can be bypassed (`git commit --no-verify`), so the CI wor
 - storage/google_drive_backend.py: Google Drive storage
 - scripts/set_webhook.py: webhook registration script
 - scripts/generate_google_drive_token.py: Google Drive OAuth token generation
+
+crash actions incident 26/08/26
